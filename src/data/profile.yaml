@@ -1,9 +1,9 @@
-- id: elena
-  name: Elena Navarro
-  role: Software Engineer & Creative Technologist
-  tagline: Building clean, accessible digital experiences with curiosity and craft.
+- id: pablo
+  name: Pablo De Robledo
+  role: Quamtum Computing Scientist
+  tagline: Optimizing our way into the future
   location: Madrid, Spain
-  email: elena@example.dev
+  email: pablo.derobledo@estudiante.uam.es
   github: https://github.com/elenanavarro
   linkedin: https://linkedin.com/in/elenanavarro
   avatar: /avatar-placeholder.svg
