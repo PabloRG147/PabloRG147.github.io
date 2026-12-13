@@ -1,22 +1,22 @@
-- id: upm-cs
-  institution: Universidad Politécnica de Madrid
-  degree: Bachelor's Degree
-  field: Computer Science
-  startDate: 2019-09-01
-  endDate: 2023-06-30
-  description: Specialized in software engineering and human-computer interaction.
+- id: uam-quantum-computing
+  institution: Universidad Autónoma de Madrid
+  degree: Master's Degree
+  field: Quantum Computing
+  startDate: "2026-09-01"
+  endDate: "2027-06-28"
+  description: "I’m studying how quantum computers work, from quantum circuits and algorithms to simulation and error correction. I’m particularly interested in applying quantum methods to optimization problems and comparing their performance with classical approaches."
   details:
-    - "Thesis: 'Accessible Design Systems — A Pattern Language for Inclusive UI Components' (Grade: 9.2/10)"
-    - Active member of the university's open-source club and hackathon team
-    - Dean's list for 3 consecutive semesters
+    - "Selected electives: Quantum Networks, Quantum Cryptography, Financial Optimization, and Machine Learning"
+    - "Expected graduation: June 2027"
 
-- id: google-ux
-  institution: Google / Coursera
-  degree: Professional Certificate
-  field: UX Design
-  startDate: 2023-02-01
-  endDate: 2023-07-15
-  description: Completed the 7-course Google UX Design Professional Certificate.
+- id: uam-computer-engineering
+  institution: Universidad Autónoma de Madrid
+  degree: Bachelor's Degree
+  field: Computer Engineering
+  startDate: "2022-09-04"
+  endDate: "2026-06-12"
+  description: " During my degree, I built a foundation in software engineering, databases, networking, and parallel computing. I put that knowledge into practice by building web applications and REST APIs, developing an HTTP server in C, and working on projects that use MQTT."
   details:
-    - Learned the full UX design process from research and wireframing to high-fidelity prototyping
-    - Created 3 end-to-end case studies with real user testing and iterative design
+    - "Final average grade: 7.65/10"
+    - "Thesis: Route Optimization with Adiabatic Quantum Computing"
+    - "Modeled routing problems using QUBO and Ising formulations and compared QuTiP simulations with results from D-Wave and QCI Dirac-3."
