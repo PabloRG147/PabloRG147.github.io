@@ -1,21 +1,13 @@
-- id: coderdojo
-  organization: CoderDojo Madrid
-  role: Lead Mentor
-  url: https://coderdojo.com
-  startDate: 2023-03-01
-  description: Teaching programming fundamentals to kids aged 7–17 through hands-on workshops every weekend.
+- id: gdg-on-campus-uam
+  organization: GDG on Campus UAM
+  role: GDG Organizer
+  url: https://gdguam.es/
+  startDate: "2026-03-16"
+  description: >
+    I volunteer with Google Developer Groups on Campus at Universidad
+    Autónoma de Madrid. I'm preparing to lead the hands-on part of a
+    workshop where students build and publish their own portfolio websites.
   contributions:
-    - Designed a beginner-friendly curriculum covering Scratch, Python, and web basics
-    - Mentored 40+ young learners across 50+ sessions
-    - Organized a community hackathon with 80 participants and 5 sponsor companies
-
-- id: gdg-madrid
-  organization: GDG Madrid
-  role: Co-organizer & Speaker
-  url: https://gdg.community.dev/gdg-madrid
-  startDate: 2024-01-15
-  description: Helping organize tech meetups and conferences for the Google Developer Group community in Madrid.
-  contributions:
-    - Co-organized 12 monthly meetups averaging 60+ attendees each
-    - Delivered 3 talks on web performance, Astro, and accessibility
-    - Launched a mentorship program connecting 15 junior developers with senior professionals
+    - Help coordinate the chapter's biweekly newsletter.
+    - Serve as a member of the chapter council.
+    - Occasionally take part in chapter events.
