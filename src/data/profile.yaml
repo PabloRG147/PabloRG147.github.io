@@ -4,20 +4,20 @@
   tagline: Optimizing our way into the future
   location: Madrid, Spain
   email: pablo.derobledo@estudiante.uam.es
-  github: https://github.com/elenanavarro
-  linkedin: https://linkedin.com/in/elenanavarro
+  github: https://github.com/PabloRG147
+  linkedin: https://linkedin.com/in/PabloDeRobledo
   avatar: /avatar-placeholder.svg
   bio:
-    - "I'm a software engineer with a passion for the intersection of design and technology. I love crafting interfaces that feel intuitive and tools that make developers' lives easier."
-    - "Currently focused on frontend architecture, design systems, and creative coding. When I'm not writing code, you'll find me mentoring at local tech communities, experimenting with generative art, or hiking in the Sierra de Guadarrama."
+    - "Hi, I’m Pablo! I’m a computer engineer and a master’s student in Quantum Computing at Universidad Autónoma de Madrid."
+    - "I’m curious about how quantum algorithms can help solve everyday problems, like finding better routes. That’s what I explored in my undergraduate thesisCurrently focused on frontend architecture, design systems, and creative coding. When I'm not writing code, you'll find me mentoring at local tech communities, experimenting with generative art, or hiking in the Sierra de Guadarrama."
   skills:
-    - TypeScript
-    - React
-    - Astro
-    - Node.js
+    - Quantum Computing
+    - Optimization Modeling
+    - Quantum Simulation
+    - Quantum Annealing
     - Python
-    - Figma
-    - Accessibility
-    - Design Systems
-    - Open Source
+    - C Programming
+    - Parallel Programming
+    - REST API Development
+    - SQL & PostgreSQL
     - Technical Writing
