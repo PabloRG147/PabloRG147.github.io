@@ -5,9 +5,9 @@
  *     These are used by the Navbar, Footer, SEO meta tags, etc.
  */
 
-export const SITE_TITLE = 'Elena Navarro — Portfolio';
+export const SITE_TITLE = 'Pablo De Robledo — Portfolio';
 export const SITE_DESCRIPTION =
-  'Software Engineer & Creative Technologist. Building clean, accessible web experiences.';
+  'I build software and explore how quantum algorithms can help tackle practical problems, like finding better routes.';
 
 /** Navigation links shown in the Navbar */
 export const NAV_LINKS = [
