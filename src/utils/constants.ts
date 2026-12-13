@@ -26,6 +26,7 @@ export const THEMES = [
   { id: 'finance', label: 'Finance' },
   { id: 'quant', label: 'Quant' },
   { id: 'math', label: 'Math' },
+  { id: 'steampunk', label: 'Steampunk' },
 ] as const;
 
 export const DEFAULT_THEME = 'classic';
